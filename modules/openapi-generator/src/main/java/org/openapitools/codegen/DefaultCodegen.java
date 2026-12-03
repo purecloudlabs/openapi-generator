@@ -379,6 +379,7 @@ public abstract class DefaultCodegen implements CodegenConfig {
                 .put("titlecase", new TitlecaseLambda())
                 .put("snakecase", new SnakecaseLambda())
                 .put("gocase", new GocaseLambda())
+                .put("removeendcomma", new RemoveEndCommaLambda())
                 .put("camelcase", new CamelCaseLambda(true).generator(this))
                 .put("pascalcase", new CamelCaseLambda(false).generator(this))
                 .put("indented", new IndentedLambda())
